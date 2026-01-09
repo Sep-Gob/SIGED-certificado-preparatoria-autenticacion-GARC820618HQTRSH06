@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GARC820618HQTRSH06
+GARC820618HQTRSH06
